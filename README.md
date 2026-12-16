@@ -25,3 +25,7 @@ Background: SPE, [Hole geometry](https://onepetro.org/spe/general-information/17
 ## v1.1 — Professional workstation
 
 Three animation modes (completion running, exploded assembly, inspection sweep), smooth camera transitions, front/side/isometric presets, playback speed and scrubbing, presentation mode, and viewport PNG capture. Equipment symbols and formation hatching are schematic; the animation does not model running forces, tool actuation, fluid flow or actual operational timing. Existing engineering calculations are unchanged. JavaScript syntax and mocked canvas playback were checked; verify live browser behavior after redeployment.
+
+## v1.3 — Environment and drilling visualization
+
+The scene selector switches between an onshore rig, offshore platform, layered subsurface cutaway and neutral CAD viewport. All rig structures, ocean geometry, formation textures and lithology colors are procedural illustrations, not field data or depth-calibrated offshore infrastructure. The separate Drill view replaces the displayed completion with an illustrative drill string, BHA and bit. Flow shows directional circulation arrows only; no hydraulics, ROP, well-control, equipment fit or drilling loads are calculated for that illustration. The completion model, checks and exports remain unchanged. Eight mocked canvas scene/mode combinations were exercised; verify the deployed browser rendering before use.
