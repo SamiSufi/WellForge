@@ -21,3 +21,7 @@ Create a GitHub repository, put `app.py`, `requirements.txt`, `wellforge.html`, 
 - Do not use this tool for operational decisions or as an approved well design. Use certified manufacturer data and qualified engineering review. Use authorized/synthetic inputs.
 
 Background: SPE, [Hole geometry](https://onepetro.org/spe/general-information/1705/Hole-geometry), for casing dimensions, drift and connection clearances. No catalog dimensions are reproduced or represented as certified.
+
+## v1.1 — Professional workstation
+
+Three animation modes (completion running, exploded assembly, inspection sweep), smooth camera transitions, front/side/isometric presets, playback speed and scrubbing, presentation mode, and viewport PNG capture. Equipment symbols and formation hatching are schematic; the animation does not model running forces, tool actuation, fluid flow or actual operational timing. Existing engineering calculations are unchanged. JavaScript syntax and mocked canvas playback were checked; verify live browser behavior after redeployment.
